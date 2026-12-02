@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-12-01T01:57:41.896Z",
- "count": 11721,
+ "fetchedAt": "2026-12-02T02:19:51.106Z",
+ "count": 11735,
  "items": [
   {
    "id": 7205,
@@ -1752,8 +1752,8 @@
    "lastmod": ""
   },
   {
-   "id": 5757,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
+   "id": 4632,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -1763,8 +1763,8 @@
    "lastmod": ""
   },
   {
-   "id": 4632,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
+   "id": 5757,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -9980,6 +9980,17 @@
    "lastmod": ""
   },
   {
+   "id": 8746,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8746-amtrak-phase-7-f59phr",
+   "slug": "amtrak-phase-7-f59phr",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 2107,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i2107-atsf-emd-f7b-bluebonnet-freight",
    "slug": "atsf-emd-f7b-bluebonnet-freight",
@@ -11182,6 +11193,17 @@
    "id": 3255,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i3255-dair-sd40-2-3025-smh-sd40-2-livery",
    "slug": "dair-sd40-2-3025-smh-sd40-2-livery",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8744,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8744-daylight-es44c4",
+   "slug": "daylight-es44c4",
    "cats": [
     "reskins",
     "north-american",
@@ -12521,6 +12543,17 @@
    "lastmod": ""
   },
   {
+   "id": 8747,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8747-rio-grande-es44ac",
+   "slug": "rio-grande-es44ac",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 17,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i17-rocky-mountaineer-lease-units",
    "slug": "rocky-mountaineer-lease-units",
@@ -12755,6 +12788,17 @@
    "id": 3367,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i3367-soo-line-sd40-2-gp38-2",
    "slug": "soo-line-sd40-2-gp38-2",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8745,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8745-southern-pacific-es44c4",
+   "slug": "southern-pacific-es44c4",
    "cats": [
     "reskins",
     "north-american",
@@ -13896,6 +13940,17 @@
    "lastmod": ""
   },
   {
+   "id": 8746,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8746-amtrak-phase-7-f59phr",
+   "slug": "amtrak-phase-7-f59phr",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 2107,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i2107-atsf-emd-f7b-bluebonnet-freight",
    "slug": "atsf-emd-f7b-bluebonnet-freight",
@@ -15098,6 +15153,17 @@
    "id": 3255,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i3255-dair-sd40-2-3025-smh-sd40-2-livery",
    "slug": "dair-sd40-2-3025-smh-sd40-2-livery",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8744,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8744-daylight-es44c4",
+   "slug": "daylight-es44c4",
    "cats": [
     "reskins",
     "north-american",
@@ -16437,6 +16503,17 @@
    "lastmod": ""
   },
   {
+   "id": 8747,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8747-rio-grande-es44ac",
+   "slug": "rio-grande-es44ac",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 17,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i17-rocky-mountaineer-lease-units",
    "slug": "rocky-mountaineer-lease-units",
@@ -16671,6 +16748,17 @@
    "id": 3367,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i3367-soo-line-sd40-2-gp38-2",
    "slug": "soo-line-sd40-2-gp38-2",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8745,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8745-southern-pacific-es44c4",
+   "slug": "southern-pacific-es44c4",
    "cats": [
     "reskins",
     "north-american",
@@ -17295,8 +17383,8 @@
    "lastmod": ""
   },
   {
-   "id": 409,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i409-conrail-autorack",
+   "id": 1200,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i1200-conrail-autorack",
    "slug": "conrail-autorack",
    "cats": [
     "reskins",
@@ -17306,8 +17394,8 @@
    "lastmod": ""
   },
   {
-   "id": 1200,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i1200-conrail-autorack",
+   "id": 409,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i409-conrail-autorack",
    "slug": "conrail-autorack",
    "cats": [
     "reskins",
@@ -18494,6 +18582,17 @@
    "lastmod": ""
   },
   {
+   "id": 8746,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8746-amtrak-phase-7-f59phr",
+   "slug": "amtrak-phase-7-f59phr",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 2107,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i2107-atsf-emd-f7b-bluebonnet-freight",
    "slug": "atsf-emd-f7b-bluebonnet-freight",
@@ -19696,6 +19795,17 @@
    "id": 3255,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i3255-dair-sd40-2-3025-smh-sd40-2-livery",
    "slug": "dair-sd40-2-3025-smh-sd40-2-livery",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8744,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8744-daylight-es44c4",
+   "slug": "daylight-es44c4",
    "cats": [
     "reskins",
     "north-american",
@@ -21035,6 +21145,17 @@
    "lastmod": ""
   },
   {
+   "id": 8747,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8747-rio-grande-es44ac",
+   "slug": "rio-grande-es44ac",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 17,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i17-rocky-mountaineer-lease-units",
    "slug": "rocky-mountaineer-lease-units",
@@ -21269,6 +21390,17 @@
    "id": 3367,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i3367-soo-line-sd40-2-gp38-2",
    "slug": "soo-line-sd40-2-gp38-2",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8745,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8745-southern-pacific-es44c4",
+   "slug": "southern-pacific-es44c4",
    "cats": [
     "reskins",
     "north-american",
@@ -21893,8 +22025,8 @@
    "lastmod": ""
   },
   {
-   "id": 409,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i409-conrail-autorack",
+   "id": 1200,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i1200-conrail-autorack",
    "slug": "conrail-autorack",
    "cats": [
     "reskins",
@@ -21904,8 +22036,8 @@
    "lastmod": ""
   },
   {
-   "id": 1200,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i1200-conrail-autorack",
+   "id": 409,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i409-conrail-autorack",
    "slug": "conrail-autorack",
    "cats": [
     "reskins",
@@ -25116,8 +25248,8 @@
    "lastmod": ""
   },
   {
-   "id": 5757,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
+   "id": 4632,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -25127,8 +25259,8 @@
    "lastmod": ""
   },
   {
-   "id": 4632,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
+   "id": 5757,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -33076,8 +33208,8 @@
    "lastmod": ""
   },
   {
-   "id": 4173,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4173-37681-revised-network-south-east",
+   "id": 5768,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5768-37681-revised-network-south-east",
    "slug": "37681-revised-network-south-east",
    "cats": [
     "reskins",
@@ -33086,8 +33218,8 @@
    "lastmod": ""
   },
   {
-   "id": 5768,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5768-37681-revised-network-south-east",
+   "id": 4173,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4173-37681-revised-network-south-east",
    "slug": "37681-revised-network-south-east",
    "cats": [
     "reskins",
@@ -42216,17 +42348,6 @@
    "lastmod": ""
   },
   {
-   "id": 8582,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8582-wcrc-class-33",
-   "slug": "wcrc-class-33",
-   "cats": [
-    "pak-file-skins",
-    "british",
-    "locomotives"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 3185,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i3185-west-cornwall-and-tees-valley-class-37-5-mods",
    "slug": "west-cornwall-and-tees-valley-class-37-5-mods",
@@ -44988,17 +45109,6 @@
    "lastmod": ""
   },
   {
-   "id": 8582,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8582-wcrc-class-33",
-   "slug": "wcrc-class-33",
-   "cats": [
-    "pak-file-skins",
-    "british",
-    "locomotives"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 3185,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i3185-west-cornwall-and-tees-valley-class-37-5-mods",
    "slug": "west-cornwall-and-tees-valley-class-37-5-mods",
@@ -46685,17 +46795,6 @@
    "id": 357,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i357-tsw2-class-20-br-blue-br-green-reskin-pack",
    "slug": "tsw2-class-20-br-blue-br-green-reskin-pack",
-   "cats": [
-    "pak-file-skins",
-    "british",
-    "locomotives"
-   ],
-   "lastmod": ""
-  },
-  {
-   "id": 8582,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8582-wcrc-class-33",
-   "slug": "wcrc-class-33",
    "cats": [
     "pak-file-skins",
     "british",
@@ -47816,8 +47915,8 @@
    "lastmod": ""
   },
   {
-   "id": 409,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i409-conrail-autorack",
+   "id": 1200,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i1200-conrail-autorack",
    "slug": "conrail-autorack",
    "cats": [
     "reskins",
@@ -47827,8 +47926,8 @@
    "lastmod": ""
   },
   {
-   "id": 1200,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i1200-conrail-autorack",
+   "id": 409,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i409-conrail-autorack",
    "slug": "conrail-autorack",
    "cats": [
     "reskins",
@@ -49257,6 +49356,17 @@
    "lastmod": ""
   },
   {
+   "id": 8746,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8746-amtrak-phase-7-f59phr",
+   "slug": "amtrak-phase-7-f59phr",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 2107,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i2107-atsf-emd-f7b-bluebonnet-freight",
    "slug": "atsf-emd-f7b-bluebonnet-freight",
@@ -50459,6 +50569,17 @@
    "id": 3255,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i3255-dair-sd40-2-3025-smh-sd40-2-livery",
    "slug": "dair-sd40-2-3025-smh-sd40-2-livery",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8744,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8744-daylight-es44c4",
+   "slug": "daylight-es44c4",
    "cats": [
     "reskins",
     "north-american",
@@ -51798,6 +51919,17 @@
    "lastmod": ""
   },
   {
+   "id": 8747,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8747-rio-grande-es44ac",
+   "slug": "rio-grande-es44ac",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 17,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i17-rocky-mountaineer-lease-units",
    "slug": "rocky-mountaineer-lease-units",
@@ -52032,6 +52164,17 @@
    "id": 3367,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i3367-soo-line-sd40-2-gp38-2",
    "slug": "soo-line-sd40-2-gp38-2",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8745,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8745-southern-pacific-es44c4",
+   "slug": "southern-pacific-es44c4",
    "cats": [
     "reskins",
     "north-american",
@@ -52656,8 +52799,8 @@
    "lastmod": ""
   },
   {
-   "id": 409,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i409-conrail-autorack",
+   "id": 1200,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i1200-conrail-autorack",
    "slug": "conrail-autorack",
    "cats": [
     "reskins",
@@ -52667,8 +52810,8 @@
    "lastmod": ""
   },
   {
-   "id": 1200,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i1200-conrail-autorack",
+   "id": 409,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c38-rolling-stock/i409-conrail-autorack",
    "slug": "conrail-autorack",
    "cats": [
     "reskins",
@@ -55879,8 +56022,8 @@
    "lastmod": ""
   },
   {
-   "id": 5757,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
+   "id": 4632,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -55890,8 +56033,8 @@
    "lastmod": ""
   },
   {
-   "id": 4632,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
+   "id": 5757,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -63839,8 +63982,8 @@
    "lastmod": ""
   },
   {
-   "id": 4173,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4173-37681-revised-network-south-east",
+   "id": 5768,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5768-37681-revised-network-south-east",
    "slug": "37681-revised-network-south-east",
    "cats": [
     "reskins",
@@ -63849,8 +63992,8 @@
    "lastmod": ""
   },
   {
-   "id": 5768,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5768-37681-revised-network-south-east",
+   "id": 4173,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4173-37681-revised-network-south-east",
    "slug": "37681-revised-network-south-east",
    "cats": [
     "reskins",
@@ -73323,17 +73466,6 @@
    "id": 357,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i357-tsw2-class-20-br-blue-br-green-reskin-pack",
    "slug": "tsw2-class-20-br-blue-br-green-reskin-pack",
-   "cats": [
-    "pak-file-skins",
-    "british",
-    "locomotives"
-   ],
-   "lastmod": ""
-  },
-  {
-   "id": 8582,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8582-wcrc-class-33",
-   "slug": "wcrc-class-33",
    "cats": [
     "pak-file-skins",
     "british",
@@ -74882,8 +75014,8 @@
    "lastmod": ""
   },
   {
-   "id": 53,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i53-eastbourne-express",
+   "id": 343,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i343-eastbourne-express",
    "slug": "eastbourne-express",
    "cats": [
     "scenario-planner-creations"
@@ -74891,8 +75023,8 @@
    "lastmod": ""
   },
   {
-   "id": 343,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i343-eastbourne-express",
+   "id": 53,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i53-eastbourne-express",
    "slug": "eastbourne-express",
    "cats": [
     "scenario-planner-creations"
@@ -75926,8 +76058,8 @@
    "lastmod": ""
   },
   {
-   "id": 4035,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c100-pak-file-scenarios/i4035-horseshoe-curve-sandbox",
+   "id": 2534,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c100-pak-file-scenarios/i2534-horseshoe-curve-sandbox",
    "slug": "horseshoe-curve-sandbox",
    "cats": [
     "pak-file-scenarios"
@@ -75935,8 +76067,8 @@
    "lastmod": ""
   },
   {
-   "id": 2534,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c100-pak-file-scenarios/i2534-horseshoe-curve-sandbox",
+   "id": 4035,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c100-pak-file-scenarios/i4035-horseshoe-curve-sandbox",
    "slug": "horseshoe-curve-sandbox",
    "cats": [
     "pak-file-scenarios"
@@ -86477,6 +86609,15 @@
    "id": 8616,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c114-rolling-stock/i8616-train-sim-world-7-west-midlands-railway-london-overground-br-class-1720-turbostar-dmu",
    "slug": "train-sim-world-7-west-midlands-railway-london-overground-br-class-1720-turbostar-dmu",
+   "cats": [
+    "rolling-stock"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8582,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c114-rolling-stock/i8582-wcrc-class-33",
+   "slug": "wcrc-class-33",
    "cats": [
     "rolling-stock"
    ],
@@ -89654,8 +89795,8 @@
    "lastmod": ""
   },
   {
-   "id": 5757,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
+   "id": 4632,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -89665,8 +89806,8 @@
    "lastmod": ""
   },
   {
-   "id": 4632,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
+   "id": 5757,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -98091,8 +98232,8 @@
    "lastmod": ""
   },
   {
-   "id": 53,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i53-eastbourne-express",
+   "id": 343,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i343-eastbourne-express",
    "slug": "eastbourne-express",
    "cats": [
     "scenario-planner-creations"
@@ -98100,8 +98241,8 @@
    "lastmod": ""
   },
   {
-   "id": 343,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i343-eastbourne-express",
+   "id": 53,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i53-eastbourne-express",
    "slug": "eastbourne-express",
    "cats": [
     "scenario-planner-creations"
@@ -100102,8 +100243,8 @@
    "lastmod": ""
   },
   {
-   "id": 4173,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4173-37681-revised-network-south-east",
+   "id": 5768,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5768-37681-revised-network-south-east",
    "slug": "37681-revised-network-south-east",
    "cats": [
     "reskins",
@@ -100112,8 +100253,8 @@
    "lastmod": ""
   },
   {
-   "id": 5768,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5768-37681-revised-network-south-east",
+   "id": 4173,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4173-37681-revised-network-south-east",
    "slug": "37681-revised-network-south-east",
    "cats": [
     "reskins",
@@ -102565,8 +102706,8 @@
    "lastmod": ""
   },
   {
-   "id": 4035,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c100-pak-file-scenarios/i4035-horseshoe-curve-sandbox",
+   "id": 2534,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c100-pak-file-scenarios/i2534-horseshoe-curve-sandbox",
    "slug": "horseshoe-curve-sandbox",
    "cats": [
     "pak-file-scenarios"
@@ -102574,8 +102715,8 @@
    "lastmod": ""
   },
   {
-   "id": 2534,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c100-pak-file-scenarios/i2534-horseshoe-curve-sandbox",
+   "id": 4035,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c100-pak-file-scenarios/i4035-horseshoe-curve-sandbox",
    "slug": "horseshoe-curve-sandbox",
    "cats": [
     "pak-file-scenarios"
@@ -119097,6 +119238,15 @@
    "id": 8616,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c114-rolling-stock/i8616-train-sim-world-7-west-midlands-railway-london-overground-br-class-1720-turbostar-dmu",
    "slug": "train-sim-world-7-west-midlands-railway-london-overground-br-class-1720-turbostar-dmu",
+   "cats": [
+    "rolling-stock"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8582,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c114-rolling-stock/i8582-wcrc-class-33",
+   "slug": "wcrc-class-33",
    "cats": [
     "rolling-stock"
    ],
