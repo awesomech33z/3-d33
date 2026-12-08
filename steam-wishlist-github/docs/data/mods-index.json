@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-12-07T08:02:31.041Z",
- "count": 11775,
+ "fetchedAt": "2026-12-08T01:57:35.397Z",
+ "count": 11787,
  "items": [
   {
    "id": 7205,
@@ -1730,17 +1730,6 @@
    "lastmod": ""
   },
   {
-   "id": 4608,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4608-37427-regional-scotrail",
-   "slug": "37427-regional-scotrail",
-   "cats": [
-    "reskins",
-    "british",
-    "british-locomotives"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5755,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5755-37427-regional-scotrail",
    "slug": "37427-regional-scotrail",
@@ -1752,9 +1741,9 @@
    "lastmod": ""
   },
   {
-   "id": 4632,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
-   "slug": "37429-regional-railways",
+   "id": 4608,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4608-37427-regional-scotrail",
+   "slug": "37427-regional-scotrail",
    "cats": [
     "reskins",
     "british",
@@ -1765,6 +1754,17 @@
   {
    "id": 5757,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
+   "slug": "37429-regional-railways",
+   "cats": [
+    "reskins",
+    "british",
+    "british-locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 4632,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -10475,8 +10475,8 @@
    "lastmod": ""
   },
   {
-   "id": 6,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i6-canadian-shortlines-pack",
+   "id": 247,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i247-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins",
@@ -10486,8 +10486,8 @@
    "lastmod": ""
   },
   {
-   "id": 247,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i247-canadian-shortlines-pack",
+   "id": 6,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i6-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins",
@@ -12469,6 +12469,17 @@
    "id": 2454,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i2454-penn-central-8112-regular-logo",
    "slug": "penn-central-8112-regular-logo",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8789,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8789-pennsylvania-acela-express",
+   "slug": "pennsylvania-acela-express",
    "cats": [
     "reskins",
     "north-american",
@@ -14435,8 +14446,8 @@
    "lastmod": ""
   },
   {
-   "id": 6,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i6-canadian-shortlines-pack",
+   "id": 247,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i247-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins",
@@ -14446,8 +14457,8 @@
    "lastmod": ""
   },
   {
-   "id": 247,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i247-canadian-shortlines-pack",
+   "id": 6,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i6-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins",
@@ -16429,6 +16440,17 @@
    "id": 2454,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i2454-penn-central-8112-regular-logo",
    "slug": "penn-central-8112-regular-logo",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8789,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8789-pennsylvania-acela-express",
+   "slug": "pennsylvania-acela-express",
    "cats": [
     "reskins",
     "north-american",
@@ -19077,8 +19099,8 @@
    "lastmod": ""
   },
   {
-   "id": 6,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i6-canadian-shortlines-pack",
+   "id": 247,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i247-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins",
@@ -19088,8 +19110,8 @@
    "lastmod": ""
   },
   {
-   "id": 247,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i247-canadian-shortlines-pack",
+   "id": 6,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i6-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins",
@@ -21071,6 +21093,17 @@
    "id": 2454,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i2454-penn-central-8112-regular-logo",
    "slug": "penn-central-8112-regular-logo",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8789,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8789-pennsylvania-acela-express",
+   "slug": "pennsylvania-acela-express",
    "cats": [
     "reskins",
     "north-american",
@@ -25226,17 +25259,6 @@
    "lastmod": ""
   },
   {
-   "id": 4608,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4608-37427-regional-scotrail",
-   "slug": "37427-regional-scotrail",
-   "cats": [
-    "reskins",
-    "british",
-    "british-locomotives"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5755,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5755-37427-regional-scotrail",
    "slug": "37427-regional-scotrail",
@@ -25248,9 +25270,9 @@
    "lastmod": ""
   },
   {
-   "id": 4632,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
-   "slug": "37429-regional-railways",
+   "id": 4608,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4608-37427-regional-scotrail",
+   "slug": "37427-regional-scotrail",
    "cats": [
     "reskins",
     "british",
@@ -25261,6 +25283,17 @@
   {
    "id": 5757,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
+   "slug": "37429-regional-railways",
+   "cats": [
+    "reskins",
+    "british",
+    "british-locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 4632,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -30330,6 +30363,17 @@
    "lastmod": ""
   },
   {
+   "id": 8785,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c85-british-rolling-stock/i8785-17175-virgin-trains",
+   "slug": "17175-virgin-trains",
+   "cats": [
+    "reskins",
+    "british",
+    "british-rolling-stock"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 7740,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c85-british-rolling-stock/i7740-6300-highland-heritage",
    "slug": "6300-highland-heritage",
@@ -33018,8 +33062,8 @@
    "lastmod": ""
   },
   {
-   "id": 4669,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4669-323251-revised-west-yorkshire-pte-red-buttermilk",
+   "id": 6169,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i6169-323251-revised-west-yorkshire-pte-red-buttermilk",
    "slug": "323251-revised-west-yorkshire-pte-red-buttermilk",
    "cats": [
     "reskins",
@@ -33028,8 +33072,8 @@
    "lastmod": ""
   },
   {
-   "id": 6169,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i6169-323251-revised-west-yorkshire-pte-red-buttermilk",
+   "id": 4669,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4669-323251-revised-west-yorkshire-pte-red-buttermilk",
    "slug": "323251-revised-west-yorkshire-pte-red-buttermilk",
    "cats": [
     "reskins",
@@ -33118,16 +33162,6 @@
    "lastmod": ""
   },
   {
-   "id": 4190,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4190-37219-early-network-south-east",
-   "slug": "37219-early-network-south-east",
-   "cats": [
-    "reskins",
-    "british-fictional"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5741,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5741-37219-early-network-south-east",
    "slug": "37219-early-network-south-east",
@@ -33138,9 +33172,9 @@
    "lastmod": ""
   },
   {
-   "id": 5743,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5743-37403-80s-scot-rail",
-   "slug": "37403-80s-scot-rail",
+   "id": 4190,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4190-37219-early-network-south-east",
+   "slug": "37219-early-network-south-east",
    "cats": [
     "reskins",
     "british-fictional"
@@ -33150,6 +33184,16 @@
   {
    "id": 4192,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4192-37403-80s-scot-rail",
+   "slug": "37403-80s-scot-rail",
+   "cats": [
+    "reskins",
+    "british-fictional"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 5743,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5743-37403-80s-scot-rail",
    "slug": "37403-80s-scot-rail",
    "cats": [
     "reskins",
@@ -42083,8 +42127,8 @@
   },
   {
    "id": 8581,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8581-class-33-br-blue-30",
-   "slug": "class-33-br-blue-30",
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8581-class-33-br-blue-40",
+   "slug": "class-33-br-blue-40",
    "cats": [
     "pak-file-skins",
     "british",
@@ -42448,6 +42492,17 @@
    "id": 7948,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c85-british-rolling-stock/i7948-17174-intercity-swallow",
    "slug": "17174-intercity-swallow",
+   "cats": [
+    "reskins",
+    "british",
+    "british-rolling-stock"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8785,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c85-british-rolling-stock/i8785-17175-virgin-trains",
+   "slug": "17175-virgin-trains",
    "cats": [
     "reskins",
     "british",
@@ -44855,8 +44910,8 @@
   },
   {
    "id": 8581,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8581-class-33-br-blue-30",
-   "slug": "class-33-br-blue-30",
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8581-class-33-br-blue-40",
+   "slug": "class-33-br-blue-40",
    "cats": [
     "pak-file-skins",
     "british",
@@ -46560,8 +46615,8 @@
   },
   {
    "id": 8581,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8581-class-33-br-blue-30",
-   "slug": "class-33-br-blue-30",
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8581-class-33-br-blue-40",
+   "slug": "class-33-br-blue-40",
    "cats": [
     "pak-file-skins",
     "british",
@@ -49904,8 +49959,8 @@
    "lastmod": ""
   },
   {
-   "id": 6,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i6-canadian-shortlines-pack",
+   "id": 247,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i247-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins",
@@ -49915,8 +49970,8 @@
    "lastmod": ""
   },
   {
-   "id": 247,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i247-canadian-shortlines-pack",
+   "id": 6,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i6-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins",
@@ -51898,6 +51953,17 @@
    "id": 2454,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i2454-penn-central-8112-regular-logo",
    "slug": "penn-central-8112-regular-logo",
+   "cats": [
+    "reskins",
+    "north-american",
+    "locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8789,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8789-pennsylvania-acela-express",
+   "slug": "pennsylvania-acela-express",
    "cats": [
     "reskins",
     "north-american",
@@ -56053,17 +56119,6 @@
    "lastmod": ""
   },
   {
-   "id": 4608,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4608-37427-regional-scotrail",
-   "slug": "37427-regional-scotrail",
-   "cats": [
-    "reskins",
-    "british",
-    "british-locomotives"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5755,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5755-37427-regional-scotrail",
    "slug": "37427-regional-scotrail",
@@ -56075,9 +56130,9 @@
    "lastmod": ""
   },
   {
-   "id": 4632,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
-   "slug": "37429-regional-railways",
+   "id": 4608,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4608-37427-regional-scotrail",
+   "slug": "37427-regional-scotrail",
    "cats": [
     "reskins",
     "british",
@@ -56088,6 +56143,17 @@
   {
    "id": 5757,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
+   "slug": "37429-regional-railways",
+   "cats": [
+    "reskins",
+    "british",
+    "british-locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 4632,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -61157,6 +61223,17 @@
    "lastmod": ""
   },
   {
+   "id": 8785,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c85-british-rolling-stock/i8785-17175-virgin-trains",
+   "slug": "17175-virgin-trains",
+   "cats": [
+    "reskins",
+    "british",
+    "british-rolling-stock"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 7740,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c85-british-rolling-stock/i7740-6300-highland-heritage",
    "slug": "6300-highland-heritage",
@@ -63845,8 +63922,8 @@
    "lastmod": ""
   },
   {
-   "id": 4669,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4669-323251-revised-west-yorkshire-pte-red-buttermilk",
+   "id": 6169,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i6169-323251-revised-west-yorkshire-pte-red-buttermilk",
    "slug": "323251-revised-west-yorkshire-pte-red-buttermilk",
    "cats": [
     "reskins",
@@ -63855,8 +63932,8 @@
    "lastmod": ""
   },
   {
-   "id": 6169,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i6169-323251-revised-west-yorkshire-pte-red-buttermilk",
+   "id": 4669,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4669-323251-revised-west-yorkshire-pte-red-buttermilk",
    "slug": "323251-revised-west-yorkshire-pte-red-buttermilk",
    "cats": [
     "reskins",
@@ -63945,16 +64022,6 @@
    "lastmod": ""
   },
   {
-   "id": 4190,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4190-37219-early-network-south-east",
-   "slug": "37219-early-network-south-east",
-   "cats": [
-    "reskins",
-    "british-fictional"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5741,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5741-37219-early-network-south-east",
    "slug": "37219-early-network-south-east",
@@ -63965,9 +64032,9 @@
    "lastmod": ""
   },
   {
-   "id": 5743,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5743-37403-80s-scot-rail",
-   "slug": "37403-80s-scot-rail",
+   "id": 4190,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4190-37219-early-network-south-east",
+   "slug": "37219-early-network-south-east",
    "cats": [
     "reskins",
     "british-fictional"
@@ -63977,6 +64044,16 @@
   {
    "id": 4192,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4192-37403-80s-scot-rail",
+   "slug": "37403-80s-scot-rail",
+   "cats": [
+    "reskins",
+    "british-fictional"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 5743,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5743-37403-80s-scot-rail",
    "slug": "37403-80s-scot-rail",
    "cats": [
     "reskins",
@@ -73262,8 +73339,8 @@
   },
   {
    "id": 8581,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8581-class-33-br-blue-30",
-   "slug": "class-33-br-blue-30",
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c18-pak-file-skins/c58-british/c112-locomotives/i8581-class-33-br-blue-40",
+   "slug": "class-33-br-blue-40",
    "cats": [
     "pak-file-skins",
     "british",
@@ -75098,8 +75175,8 @@
    "lastmod": ""
   },
   {
-   "id": 343,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i343-eastbourne-express",
+   "id": 53,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i53-eastbourne-express",
    "slug": "eastbourne-express",
    "cats": [
     "scenario-planner-creations"
@@ -75107,8 +75184,8 @@
    "lastmod": ""
   },
   {
-   "id": 53,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i53-eastbourne-express",
+   "id": 343,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i343-eastbourne-express",
    "slug": "eastbourne-express",
    "cats": [
     "scenario-planner-creations"
@@ -79313,6 +79390,15 @@
    "id": 851,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-patches/i851-isle-of-wight-working-hovercraft",
    "slug": "isle-of-wight-working-hovercraft",
+   "cats": [
+    "patches"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8787,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-patches/i8787-iza-hfirrs-weathering-enhancement-pack",
+   "slug": "iza-hfirrs-weathering-enhancement-pack",
    "cats": [
     "patches"
    ],
@@ -87530,6 +87616,15 @@
    "id": 6822,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c75-utilities/i6822-tsw-addon-manager",
    "slug": "tsw-addon-manager",
+   "cats": [
+    "utilities"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8788,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c75-utilities/i8788-tsw-companion-hud",
+   "slug": "tsw-companion-hud",
    "cats": [
     "utilities"
    ],
@@ -89992,17 +90087,6 @@
    "lastmod": ""
   },
   {
-   "id": 4608,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4608-37427-regional-scotrail",
-   "slug": "37427-regional-scotrail",
-   "cats": [
-    "reskins",
-    "british",
-    "british-locomotives"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5755,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5755-37427-regional-scotrail",
    "slug": "37427-regional-scotrail",
@@ -90014,9 +90098,9 @@
    "lastmod": ""
   },
   {
-   "id": 4632,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
-   "slug": "37429-regional-railways",
+   "id": 4608,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4608-37427-regional-scotrail",
+   "slug": "37427-regional-scotrail",
    "cats": [
     "reskins",
     "british",
@@ -90027,6 +90111,17 @@
   {
    "id": 5757,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i5757-37429-regional-railways",
+   "slug": "37429-regional-railways",
+   "cats": [
+    "reskins",
+    "british",
+    "british-locomotives"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 4632,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i4632-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins",
@@ -95096,6 +95191,17 @@
    "lastmod": ""
   },
   {
+   "id": 8785,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c85-british-rolling-stock/i8785-17175-virgin-trains",
+   "slug": "17175-virgin-trains",
+   "cats": [
+    "reskins",
+    "british",
+    "british-rolling-stock"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 7740,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c85-british-rolling-stock/i7740-6300-highland-heritage",
    "slug": "6300-highland-heritage",
@@ -98451,8 +98557,8 @@
    "lastmod": ""
   },
   {
-   "id": 343,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i343-eastbourne-express",
+   "id": 53,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i53-eastbourne-express",
    "slug": "eastbourne-express",
    "cats": [
     "scenario-planner-creations"
@@ -98460,8 +98566,8 @@
    "lastmod": ""
   },
   {
-   "id": 53,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i53-eastbourne-express",
+   "id": 343,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c17-scenario-planner-creations/i343-eastbourne-express",
    "slug": "eastbourne-express",
    "cats": [
     "scenario-planner-creations"
@@ -100272,8 +100378,8 @@
    "lastmod": ""
   },
   {
-   "id": 4669,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4669-323251-revised-west-yorkshire-pte-red-buttermilk",
+   "id": 6169,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i6169-323251-revised-west-yorkshire-pte-red-buttermilk",
    "slug": "323251-revised-west-yorkshire-pte-red-buttermilk",
    "cats": [
     "reskins",
@@ -100282,8 +100388,8 @@
    "lastmod": ""
   },
   {
-   "id": 6169,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i6169-323251-revised-west-yorkshire-pte-red-buttermilk",
+   "id": 4669,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4669-323251-revised-west-yorkshire-pte-red-buttermilk",
    "slug": "323251-revised-west-yorkshire-pte-red-buttermilk",
    "cats": [
     "reskins",
@@ -100372,16 +100478,6 @@
    "lastmod": ""
   },
   {
-   "id": 4190,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4190-37219-early-network-south-east",
-   "slug": "37219-early-network-south-east",
-   "cats": [
-    "reskins",
-    "british-fictional"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5741,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5741-37219-early-network-south-east",
    "slug": "37219-early-network-south-east",
@@ -100392,9 +100488,9 @@
    "lastmod": ""
   },
   {
-   "id": 5743,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5743-37403-80s-scot-rail",
-   "slug": "37403-80s-scot-rail",
+   "id": 4190,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4190-37219-early-network-south-east",
+   "slug": "37219-early-network-south-east",
    "cats": [
     "reskins",
     "british-fictional"
@@ -100404,6 +100500,16 @@
   {
    "id": 4192,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i4192-37403-80s-scot-rail",
+   "slug": "37403-80s-scot-rail",
+   "cats": [
+    "reskins",
+    "british-fictional"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 5743,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c34-british-fictional/i5743-37403-80s-scot-rail",
    "slug": "37403-80s-scot-rail",
    "cats": [
     "reskins",
@@ -109207,6 +109313,15 @@
    "id": 851,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-patches/i851-isle-of-wight-working-hovercraft",
    "slug": "isle-of-wight-working-hovercraft",
+   "cats": [
+    "patches"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8787,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-patches/i8787-iza-hfirrs-weathering-enhancement-pack",
+   "slug": "iza-hfirrs-weathering-enhancement-pack",
    "cats": [
     "patches"
    ],
@@ -120314,6 +120429,15 @@
    "id": 6822,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c75-utilities/i6822-tsw-addon-manager",
    "slug": "tsw-addon-manager",
+   "cats": [
+    "utilities"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 8788,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c75-utilities/i8788-tsw-companion-hud",
+   "slug": "tsw-companion-hud",
    "cats": [
     "utilities"
    ],
