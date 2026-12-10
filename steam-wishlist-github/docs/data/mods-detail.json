@@ -33029,12 +33029,12 @@
  },
  "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-patches/i8591-hide-overhead-line-equipment-catenary-ohle": {
   "title": "Hide Overhead Line Equipment / Catenary / OHLE",
-  "forVer": null,
+  "forVer": 7,
   "orNewer": false,
   "mentions": [
    7
   ],
-  "at": 1796090501307
+  "at": 1796871486974
  },
  "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c83-british/c33-british-locomotives/i8598-90040-freightliner-orange": {
   "title": "90040 - Freightliner Orange",
@@ -33659,7 +33659,7 @@
   "forVer": null,
   "orNewer": false,
   "mentions": [],
-  "at": 1796090501929
+  "at": 1796871488260
  },
  "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c106-menu-music/i8736-ir-sim-menu-music-mod": {
   "title": "IR-Sim Menu music mod",
@@ -33668,7 +33668,7 @@
   "mentions": [
    7
   ],
-  "at": 1796090502540
+  "at": 1796871488918
  },
  "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/c31-north-american/c37-locomotives/i8746-amtrak-phase-7-f59phr": {
   "title": "Amtrak Phase 7 F59PHr",
@@ -33938,5 +33938,32 @@
    7
   ],
   "at": 1796754152120
+ },
+ "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-patches/i8787-iza-hfirrs-weathering-enhancement-pack": {
+  "title": "IZA \"Hfirrs\" Weathering Enhancement Pack",
+  "forVer": null,
+  "orNewer": false,
+  "mentions": [
+   7
+  ],
+  "at": 1796871487606
+ },
+ "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c75-utilities/i8788-tsw-companion-desk-hud": {
+  "title": "TSW Companion (DeskHUD)",
+  "forVer": null,
+  "orNewer": false,
+  "mentions": [],
+  "at": 1796871489512
+ },
+ "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c109-other/i8794-train-sim-world-7-photorealistic-reshade": {
+  "title": "Train Sim World 7 - Photorealistic Reshade",
+  "forVer": 7,
+  "orNewer": false,
+  "mentions": [
+   2,
+   3,
+   7
+  ],
+  "at": 1796871490143
  }
 }
