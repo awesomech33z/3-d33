@@ -1,10 +1,9 @@
 {
  "swa": 2,
- "stand": "2026-12-12",
- "refreshedAt": "2026-12-12T09:30:42.614Z",
+ "stand": "2026-12-13",
+ "refreshedAt": "2026-12-13T04:22:23.068Z",
  "wishlist": [
   491540,
-  2582310,
   2707070,
   3493540,
   3663520,
@@ -79,7 +78,7 @@
   {
    "id": 1420770,
    "name": "Winter Resort Simulator 2",
-   "hours": 10.8
+   "hours": 11.9
   },
   {
    "id": 1815780,
@@ -129,7 +128,7 @@
   {
    "id": 4678800,
    "name": "Train Sim World® 7",
-   "hours": 83.7
+   "hours": 84.1
   }
  ],
  "ownedApps": [],
