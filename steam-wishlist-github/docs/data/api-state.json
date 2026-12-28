@@ -8,7 +8,7 @@
  "state": {
   "swa": 2,
   "stand": "2026-12-28",
-  "refreshedAt": "2026-12-28T06:22:07.240Z",
+  "refreshedAt": "2026-12-28T22:24:52.780Z",
   "wishlist": [
    491540,
    2707070,
@@ -136,7 +136,7 @@
    {
     "id": 4678800,
     "name": "Train Sim World® 7",
-    "hours": 88.9
+    "hours": 90.9
    }
   ],
   "ownedApps": [],
@@ -5420,6 +5420,6 @@
  },
  "mods": {
   "count": 7932,
-  "fetchedAt": "2026-12-28T06:22:09.728Z"
+  "fetchedAt": "2026-12-28T22:24:55.326Z"
  }
 }
