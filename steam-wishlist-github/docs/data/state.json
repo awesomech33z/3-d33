@@ -1,9 +1,8 @@
 {
  "swa": 2,
  "stand": "2026-12-30",
- "refreshedAt": "2026-12-30T06:18:02.228Z",
+ "refreshedAt": "2026-12-30T23:31:30.230Z",
  "wishlist": [
-  491540,
   2707070,
   3493540,
   4679400,
@@ -44,7 +43,7 @@
   {
    "id": 629520,
    "name": "Soundpad",
-   "hours": 3.4
+   "hours": 6.3
   },
   {
    "id": 850170,
@@ -119,7 +118,7 @@
   {
    "id": 4148530,
    "name": "City Transport Simulator 2026",
-   "hours": 41.7
+   "hours": 42
   },
   {
    "id": 4622530,
@@ -129,7 +128,7 @@
   {
    "id": 4678800,
    "name": "Train Sim World® 7",
-   "hours": 91.8
+   "hours": 94.2
   }
  ],
  "ownedApps": [],
