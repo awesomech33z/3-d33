@@ -1,6 +1,6 @@
 {
- "fetchedAt": "2026-12-29T19:55:49.839Z",
- "count": 7936,
+ "fetchedAt": "2026-12-30T06:18:04.771Z",
+ "count": 7938,
  "items": [
   {
    "id": 2560,
@@ -3603,6 +3603,15 @@
    "lastmod": ""
   },
   {
+   "id": 8936,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-fixes-and-enhancements/i8936-sd70-safety-systems-scoring-fix",
+   "slug": "sd70-safety-systems-scoring-fix",
+   "cats": [
+    "fixes-and-enhancements"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 955,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-fixes-and-enhancements/i955-sehs-enhancement-pack-tsw3-compatible-v31",
    "slug": "sehs-enhancement-pack-tsw3-compatible-v31",
@@ -7131,8 +7140,8 @@
    "lastmod": ""
   },
   {
-   "id": 5743,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5743-37403-80s-scot-rail",
+   "id": 4192,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4192-37403-80s-scot-rail",
    "slug": "37403-80s-scot-rail",
    "cats": [
     "reskins"
@@ -7140,8 +7149,8 @@
    "lastmod": ""
   },
   {
-   "id": 4192,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4192-37403-80s-scot-rail",
+   "id": 5743,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5743-37403-80s-scot-rail",
    "slug": "37403-80s-scot-rail",
    "cats": [
     "reskins"
@@ -7203,8 +7212,8 @@
    "lastmod": ""
   },
   {
-   "id": 4631,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4631-37414-regional-railways",
+   "id": 5748,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5748-37414-regional-railways",
    "slug": "37414-regional-railways",
    "cats": [
     "reskins"
@@ -7212,8 +7221,8 @@
    "lastmod": ""
   },
   {
-   "id": 5748,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5748-37414-regional-railways",
+   "id": 4631,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4631-37414-regional-railways",
    "slug": "37414-regional-railways",
    "cats": [
     "reskins"
@@ -7257,15 +7266,6 @@
    "lastmod": ""
   },
   {
-   "id": 4608,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4608-37427-regional-scotrail",
-   "slug": "37427-regional-scotrail",
-   "cats": [
-    "reskins"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5755,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5755-37427-regional-scotrail",
    "slug": "37427-regional-scotrail",
@@ -7275,9 +7275,9 @@
    "lastmod": ""
   },
   {
-   "id": 5757,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5757-37429-regional-railways",
-   "slug": "37429-regional-railways",
+   "id": 4608,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4608-37427-regional-scotrail",
+   "slug": "37427-regional-scotrail",
    "cats": [
     "reskins"
    ],
@@ -7286,6 +7286,15 @@
   {
    "id": 4632,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4632-37429-regional-railways",
+   "slug": "37429-regional-railways",
+   "cats": [
+    "reskins"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 5757,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5757-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins"
@@ -10650,8 +10659,8 @@
    "lastmod": ""
   },
   {
-   "id": 6707,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i6707-bnsf-autorack",
+   "id": 781,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i781-bnsf-autorack",
    "slug": "bnsf-autorack",
    "cats": [
     "reskins"
@@ -10659,8 +10668,8 @@
    "lastmod": ""
   },
   {
-   "id": 781,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i781-bnsf-autorack",
+   "id": 6707,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i6707-bnsf-autorack",
    "slug": "bnsf-autorack",
    "cats": [
     "reskins"
@@ -12207,8 +12216,8 @@
    "lastmod": ""
   },
   {
-   "id": 6,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i6-canadian-shortlines-pack",
+   "id": 247,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i247-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins"
@@ -12216,8 +12225,8 @@
    "lastmod": ""
   },
   {
-   "id": 247,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i247-canadian-shortlines-pack",
+   "id": 6,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i6-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins"
@@ -29649,6 +29658,15 @@
    "lastmod": ""
   },
   {
+   "id": 8936,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-fixes-and-enhancements/i8936-sd70-safety-systems-scoring-fix",
+   "slug": "sd70-safety-systems-scoring-fix",
+   "cats": [
+    "fixes-and-enhancements"
+   ],
+   "lastmod": ""
+  },
+  {
    "id": 955,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c19-fixes-and-enhancements/i955-sehs-enhancement-pack-tsw3-compatible-v31",
    "slug": "sehs-enhancement-pack-tsw3-compatible-v31",
@@ -33177,8 +33195,8 @@
    "lastmod": ""
   },
   {
-   "id": 5743,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5743-37403-80s-scot-rail",
+   "id": 4192,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4192-37403-80s-scot-rail",
    "slug": "37403-80s-scot-rail",
    "cats": [
     "reskins"
@@ -33186,8 +33204,8 @@
    "lastmod": ""
   },
   {
-   "id": 4192,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4192-37403-80s-scot-rail",
+   "id": 5743,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5743-37403-80s-scot-rail",
    "slug": "37403-80s-scot-rail",
    "cats": [
     "reskins"
@@ -33249,8 +33267,8 @@
    "lastmod": ""
   },
   {
-   "id": 4631,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4631-37414-regional-railways",
+   "id": 5748,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5748-37414-regional-railways",
    "slug": "37414-regional-railways",
    "cats": [
     "reskins"
@@ -33258,8 +33276,8 @@
    "lastmod": ""
   },
   {
-   "id": 5748,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5748-37414-regional-railways",
+   "id": 4631,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4631-37414-regional-railways",
    "slug": "37414-regional-railways",
    "cats": [
     "reskins"
@@ -33303,15 +33321,6 @@
    "lastmod": ""
   },
   {
-   "id": 4608,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4608-37427-regional-scotrail",
-   "slug": "37427-regional-scotrail",
-   "cats": [
-    "reskins"
-   ],
-   "lastmod": ""
-  },
-  {
    "id": 5755,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5755-37427-regional-scotrail",
    "slug": "37427-regional-scotrail",
@@ -33321,9 +33330,9 @@
    "lastmod": ""
   },
   {
-   "id": 5757,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5757-37429-regional-railways",
-   "slug": "37429-regional-railways",
+   "id": 4608,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4608-37427-regional-scotrail",
+   "slug": "37427-regional-scotrail",
    "cats": [
     "reskins"
    ],
@@ -33332,6 +33341,15 @@
   {
    "id": 4632,
    "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i4632-37429-regional-railways",
+   "slug": "37429-regional-railways",
+   "cats": [
+    "reskins"
+   ],
+   "lastmod": ""
+  },
+  {
+   "id": 5757,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i5757-37429-regional-railways",
    "slug": "37429-regional-railways",
    "cats": [
     "reskins"
@@ -36696,8 +36714,8 @@
    "lastmod": ""
   },
   {
-   "id": 6707,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i6707-bnsf-autorack",
+   "id": 781,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i781-bnsf-autorack",
    "slug": "bnsf-autorack",
    "cats": [
     "reskins"
@@ -36705,8 +36723,8 @@
    "lastmod": ""
   },
   {
-   "id": 781,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i781-bnsf-autorack",
+   "id": 6707,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i6707-bnsf-autorack",
    "slug": "bnsf-autorack",
    "cats": [
     "reskins"
@@ -38253,8 +38271,8 @@
    "lastmod": ""
   },
   {
-   "id": 6,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i6-canadian-shortlines-pack",
+   "id": 247,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i247-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins"
@@ -38262,8 +38280,8 @@
    "lastmod": ""
   },
   {
-   "id": 247,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i247-canadian-shortlines-pack",
+   "id": 6,
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c16-reskins/i6-canadian-shortlines-pack",
    "slug": "canadian-shortlines-pack",
    "cats": [
     "reskins"
@@ -57541,8 +57559,8 @@
   },
   {
    "id": 5653,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c113-announcements/i5653-announcements-for-harlem-line-ready-to-play-soundpadmetro-speak",
-   "slug": "announcements-for-harlem-line-ready-to-play-soundpadmetro-speak",
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c113-announcements/i5653-announcements-for-harlem-line-ready-to-play-soundpadlatest-metro-speak-community-edition",
+   "slug": "announcements-for-harlem-line-ready-to-play-soundpadlatest-metro-speak-community-edition",
    "cats": [
     "announcements"
    ],
@@ -67207,8 +67225,8 @@
   },
   {
    "id": 5653,
-   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c113-announcements/i5653-announcements-for-harlem-line-ready-to-play-soundpadmetro-speak",
-   "slug": "announcements-for-harlem-line-ready-to-play-soundpadmetro-speak",
+   "url": "https://www.trainsimcommunity.com/mods/c3-train-sim-world/c113-announcements/i5653-announcements-for-harlem-line-ready-to-play-soundpadlatest-metro-speak-community-edition",
+   "slug": "announcements-for-harlem-line-ready-to-play-soundpadlatest-metro-speak-community-edition",
    "cats": [
     "announcements"
    ],
