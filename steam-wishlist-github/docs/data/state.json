@@ -1,7 +1,7 @@
 {
  "swa": 2,
  "stand": "2027-01-01",
- "refreshedAt": "2027-01-01T06:49:09.986Z",
+ "refreshedAt": "2027-01-01T19:49:22.938Z",
  "wishlist": [
   2707070,
   3493540,
@@ -118,7 +118,7 @@
   {
    "id": 4148530,
    "name": "City Transport Simulator 2026",
-   "hours": 42
+   "hours": 43.2
   },
   {
    "id": 4622530,
@@ -128,7 +128,7 @@
   {
    "id": 4678800,
    "name": "Train Sim World® 7",
-   "hours": 94.9
+   "hours": 95.5
   }
  ],
  "ownedApps": [],
